@@ -80,5 +80,8 @@
         <symbol id="send" viewBox="0 0 24 24" fill="none">
                     <path fill="currentColor" d="M24 0 0 11.25l7.668 2.856L18.75 4.5l-8.445 10.59L18.765 18 24 0zM7.5 24l4.5-4.35-4.5-1.5V24z" />
                 </symbol>
+        <symbol id="menu" viewBox="0 0 24 24">
+                    <path fill="currentColor" d="M3 6h18v2H3V6zm0 5h18v2H3v-2zm0 5h18v2H3v-2z" />
+                </symbol>
     </defs>
 </svg>

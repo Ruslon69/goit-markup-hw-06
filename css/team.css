@@ -95,6 +95,8 @@
         justify-content: center;
         column-gap: 24px;
         row-gap: 64px;
+        max-width: 552px;
+        margin: 0 auto;
     }
 
     .team-item {
@@ -107,6 +109,8 @@
     .team-list {
         flex-wrap: nowrap;
         gap: 24px;
+        max-width: none;
+        margin: 0;
     }
 
     .team-item {
